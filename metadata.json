@@ -1,0 +1,6 @@
+{
+  "name": "Hồ Sơ Tài Trợ - Tết Ấm Tình Thương 2027",
+  "description": "Cổng thông tin hồ sơ kêu gọi tài trợ chính thức cho chiến dịch tình nguyện Tết Ấm Tình Thương 2027 - Hội Sinh viên Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
